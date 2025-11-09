@@ -1,0 +1,22 @@
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.loading,
+.no-tasks {
+  text-align: center;
+  padding: 2rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+  color: #666;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .task-list {
+    grid-template-columns: 1fr;
+  }
+}
