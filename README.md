@@ -2,6 +2,18 @@
 
 A full-stack application for managing employee tasks with team collaboration features. Built with Node.js/Express backend, MongoDB database, and React frontend.
 
+## 🖼️ Project Preview
+
+Here’s how the **Employee Task Tracker** looks in action:
+
+### 🔹 Dashboard Overview
+![Dashboard Preview](./preview.png)
+_The dashboard displays all tasks with filtering, sorting, and search options._
+
+### 🔹 Task Management Interface
+![Task Management Preview](./preview1.png)
+_Users can add, edit, delete, and track task progress using intuitive cards and status labels._
+
 ## Features
 
 - **User Authentication**: Secure signup and login system with JWT tokens
